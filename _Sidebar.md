@@ -1,5 +1,5 @@
 # 总结
-###  Kotlin
+###  技术
 > # [Kotlin技术总结](https://github.com/kail2016/TechnologyLearning/wiki/kotlin%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF)
 > [一、kotlin基础](https://github.com/kail2016/TechnologyLearning/wiki/kotlin%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF#%E4%B8%80kotlin-%E5%9F%BA%E7%A1%80)<br/>
 > [二、lamda表达式](https://github.com/kail2016/TechnologyLearning/wiki/kotlin%E6%A0%B8%E5%BF%83%E6%8A%80%E6%9C%AF#%E4%BA%8Clamda%E8%A1%A8%E8%BE%BE%E5%BC%8F)<br/>
