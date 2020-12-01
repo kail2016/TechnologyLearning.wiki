@@ -1,4 +1,4 @@
-# Kotlin 核心技术
+# Kotlin 技术总结
 
 ## 一、kotlin 基础
 
