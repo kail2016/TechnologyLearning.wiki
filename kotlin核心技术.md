@@ -237,16 +237,6 @@ class TestKt2<out T> {
 
 ## 五、设计模式
 
-git代码样例：https://github.com/dbacinski/Design-Patterns-In-Kotlin
-
-https://juejin.cn/post/6844903662922235918
-
-21个优秀的学习资源Kotlin
-
-https://www.jianshu.com/p/dbfa950cf8fd
-
-https://android.jlelse.eu/learn-kotlin-while-developing-an-android-app-introduction-567e21ff9664
-
 ### （一）创建型模式
 
 #### 1 静态工厂
